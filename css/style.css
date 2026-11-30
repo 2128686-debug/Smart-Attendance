@@ -1,0 +1,175 @@
+
+:root {
+    --navy: #172D4D;
+    --blue: #7EACD5;
+    --light-blue: #E2EDF7;
+    --background: #F1F5F9;
+    --white: #FFFFFF;
+    --text: #334155;
+    --muted: #64748B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Cards */
+.login-card,
+.teacher-card {
+    background: var(--white);
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(23, 45, 77, 0.08);
+}
+
+/* Headings */
+h1, h2 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+p {
+    color: var(--muted);
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    color: var(--navy);
+    font-weight: 600;
+    margin: 15px 0 7px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D5DFE9;
+    border-radius: 9px;
+    background: #FAFCFE;
+    color: var(--text);
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(126, 172, 213, 0.18);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #25466F;
+}
+
+/* QR Area */
+.qr-area {
+    margin: 22px auto;
+    padding: 20px;
+    background: var(--light-blue);
+    border-radius: 14px;
+    width: fit-content;
+}
+
+/* Status */
+.status {
+    color: #25845B;
+    font-weight: 600;
+}
+
+/* Attendance Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 8px;
+}
+
+td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #E2E8F0;
+    color: var(--text);
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #F1F6FB;
+}
+
+/* Links */
+a {
+    color: #397BB5;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .login-card,
+    .teacher-card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+}

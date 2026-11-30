@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="login-card">
+
+            <h1>Face Recognition</h1>
+
+            <p>Position your face in front of the camera</p>
+
+            <video id="video" autoplay muted playsinline
+                   style="width:100%; border-radius:12px;">
+            </video>
+
+            <button id="startCamera">Start Camera</button>
+
+            <p id="message"></p>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.js"></script>
+
+    <script src="js/face.js"></script>
+
+</body>
+</html>
