@@ -118,11 +118,11 @@ await set(
 listenToAttendance(sessionCode);
     qrArea.innerHTML = "";
 
-   const attendanceURL =
-    "http://172.16.21.165:5500/attendance.html?session=" + sessionCode;
+   const attendanceURL = new URL("attendance.html", window.location.href);
+attendanceURL.searchParams.set("session", sessionCode);
 
     new QRCode(qrArea, {
-        text: attendanceURL,
+       text: attendanceURL.toString(),
         width: 200,
         height: 200
     });
